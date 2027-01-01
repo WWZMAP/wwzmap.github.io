@@ -1,0 +1,46 @@
+#styles button{flex:1;padding:6px 3px;font-size:12px;white-space:nowrap}
+.look{background:linear-gradient(120deg,#162a34,#11212e)}
+#lookOpts,#spawnBtns,#eyeMenu,#tour{display:flex;gap:6px;align-items:center}
+#lookOpts{justify-content:space-between;font-size:12px;color:#c8d8da;margin:12px 0 8px}
+#lookOpts label,#eyeMenu label{display:flex;align-items:center;gap:3px;white-space:nowrap}
+#lookOpts input[type=range]{width:49px}
+#lookNote{font-size:11px;color:#a6bfc8;line-height:1.65;margin:5px 0 10px}
+#spawnBtns button{flex:1;color:#c1e6e3;background:#1d3742;border-color:#304d5c}
+#spawnBtns #playRoute{background:#95e3ce;color:#0d2526;border-color:#a1efd4;font-weight:bold}
+#spawnBtns button.active{outline:2px solid #78e4bf}
+#eyeMenu,#tour,#touchPad{position:absolute;left:18px;z-index:2}
+#eyeMenu{top:16px}
+#eyeMenu .glass{height:36px;padding:6px 13px;display:flex;align-items:center;font-size:13px}
+#tour{bottom:17px;right:18px;padding:10px;flex-wrap:wrap}
+#tour select{flex:1 1 auto;max-width:36%;min-width:126px}
+#tour input{flex:2;min-width:82px;width:100px}#tour span{font:12px Consolas;color:#c4e5ec}
+#tour #go{color:#78e4bf}
+#touchPad{bottom:106px;display:grid;grid-template-columns:repeat(3,41px);gap:4px}
+#touchPad button{touch-action:none;user-select:none;background:#0b1722c9;color:white;height:39px;font-size:18px}
+#touchPad button:first-child{grid-column:2}#touchPad button:nth-child(2){grid-column:1}
+.inEye #viewTitle,.inEye #zoomtools,.inEye .toptools,.inEye .legend,.inEye #ribbon,.inEye #card,.inEye #planner{display:none!important}
+.inEye #status{bottom:95px}
+.inEye #field{cursor:move!important}
+#viewTitle span{color:#edf7fa;text-shadow:1px 1px 4px black,0 0 6px black}
+#screen.scenic .legend{color:#fff;font-weight:600;text-shadow:1px 1px 3px #000,0 0 5px #000}
+@media(max-width:1100px){#lookOpts{flex-wrap:wrap}#lookOpts label{font-size:11px}#lookOpts input[type=range]{width:40px}}
+@media(max-width:780px){#eyeMenu,#tour{left:9px;right:9px}#eyeMenu{gap:4px}#eyeMenu .glass{padding:4px 7px;font-size:12px}#tour{bottom:9px;padding:7px;gap:5px}#tour button{padding:4px 8px}#tour select{max-width:100%;flex:1}#tour input{flex-basis:44%}.inEye #status{top:61px;bottom:auto}#viewTitle{top:101px}}
+@media(max-width:560px){#tour select{width:128px}#touchPad{bottom:116px;left:10px}#viewTitle{top:98px}}
+@media(max-height:550px){#touchPad{bottom:64px}}
+
+#seats{display:flex;align-items:center;gap:6px;margin:8px 0 11px}
+#seats span{flex:1;color:#b3cdd5;font-size:12px}
+#seats button{font:600 13px Consolas,monospace;padding:4px 12px;color:#e6eeef}
+#seats button:hover{border-color:#8cf1d4;color:#97ffe1}
+
+#screen.comparing #land{clip-path:inset(0 0 0 var(--split))}
+#splitLine{position:absolute;pointer-events:none;top:0;bottom:0;left:var(--split);width:2px;background:#a1f7dfcd;box-shadow:0 0 0 1px #06101c66}
+#splitGrip{position:absolute;pointer-events:auto;cursor:ew-resize;left:1px;top:50%;transform:translate(-50%,-50%);height:45px;width:37px;display:flex;align-items:center;justify-content:center;gap:4px;color:#a1f7df;background:#102935f5;border:1px solid #86dac5;box-shadow:0 3px 12px #041621a8;border-radius:12px;touch-action:none;user-select:none;font-size:10px}
+#splitGrip:focus-visible,#splitGrip:hover{background:#235143;color:#fff}
+#splitGrip span{pointer-events:none}
+.tactical-link{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:10px;color:#93a9b3;font-size:11px}
+.tactical-link a{font-size:12px;color:#98e4d2;font-weight:600}
+.tactical-link a:hover{text-decoration:underline}
+#styles button{padding-inline:1px}
+@media(max-width:1100px){#styles button{font-size:11px}}
+@media(max-width:780px){#styles button{font-size:12px}}
